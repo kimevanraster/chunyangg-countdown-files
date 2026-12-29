@@ -1,0 +1,11 @@
+lang:ko_kr
+onboardAccessibility:false
+skipMultiplayerWarning:true
+joinedFirstServer:true
+tutorialStep:none
+narrator:0
+renderDistance:16
+simulationDistance:8
+maxFps:120
+soundCategory_master:0.5
+soundCategory_music:0.0
