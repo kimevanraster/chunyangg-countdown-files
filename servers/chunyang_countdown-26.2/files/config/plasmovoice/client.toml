@@ -1,0 +1,10 @@
+check_for_updates = false
+
+[[key_bindings]]
+name = "key.plasmovoice.proximity.ptt"
+category = "hidden"
+keys = ["key.keyboard.g"]
+any_context = true
+
+[overlay]
+overlay_position = "TOP_RIGHT"
