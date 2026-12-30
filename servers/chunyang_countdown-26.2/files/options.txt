@@ -1,3 +1,4 @@
+version:4903
 lang:ko_kr
 onboardAccessibility:false
 skipMultiplayerWarning:true
@@ -9,3 +10,17 @@ simulationDistance:8
 maxFps:120
 soundCategory_master:0.5
 soundCategory_music:0.0
+renderClouds:"false"
+entityShadows:false
+biomeBlendRadius:2
+mipmapLevels:4
+particles:0
+improvedTransparency:false
+vignette:true
+weatherRadius:10
+fov:0.15
+autoJump:false
+rotateWithMinecart:false
+soundCategory_ui:1.0
+resourcePacks:["vanilla","file/chunyang_pack.zip"]
+incompatibleResourcePacks:[]
