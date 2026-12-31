@@ -24,3 +24,4 @@ rotateWithMinecart:false
 soundCategory_ui:1.0
 resourcePacks:["vanilla","file/chunyangg_countdown.zip","file/chunyang_pack.zip"]
 incompatibleResourcePacks:[]
+guiScale:3
